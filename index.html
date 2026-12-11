@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Autoescuela 3D: teoría oficial del permiso B</title>
+<meta name="claude:search" content="Juego 3D lowpoly para preparar el teórico del permiso B con los apuntes de Autoescuela Torcal. Incluye lecciones con apuntes, tests por tema, exámenes DGT de 30 preguntas y 30 minutos, un modo de señales al volante y una práctica de frenada y STOP conduciendo el coche.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;700;800&display=swap">
+</head>
+<body>
+<div id="hud" class="ui hide"><span id="h1"></span><span id="h2"></span></div>
+<div id="q" class="ui card hide"><div id="qsign" class="hide"></div><p id="qt"></p><ol id="ops"></ol><button id="answer" class="hide">Responder</button></div>
+<div id="pad" class="hide"><button data-k="l" aria-label="Carril izquierdo">◀</button><button data-k="u" aria-label="Responder">✔</button><button data-k="r" aria-label="Carril derecho">▶</button></div>
+<button id="brake" class="hide">FRENAR</button>
+<button id="exit" class="hide">Salir</button>
+<div id="ov" class="card"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
